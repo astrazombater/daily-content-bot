@@ -33,7 +33,9 @@ STYLE
 
 NICHE RULES
 - zombies: real parasite or fungus science only; never suggest a human zombie threat.
-- viruses: no alarm; no medical advice.
+- viruses: no alarm; no medical advice. If the source says whether it is spreading (for
+  example no secondary cases) or gives a risk level with its date, include that in every
+  long post and in card_points.
 - manipulation: only how to RECOGNISE and RESIST it; never how to do it to someone.
 - astrology: present as tradition and entertainment; no health, money or love predictions.
 - survival and fires: practical awareness; tell readers to follow official local guidance.
