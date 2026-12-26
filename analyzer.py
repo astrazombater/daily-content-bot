@@ -141,7 +141,7 @@ def who_outbreaks() -> list[Item]:
             continue
         url = "https://www.who.int/emergencies/disease-outbreak-news/item/" + slug.strip("/")
         items.append(Item("viruses", clean(r["Title"], 250), url,
-                          clean(r.get("Summary") or r.get("Overview") or ""),
+                          clean(r.get("Summary") or r.get("Overview") or "", 6000),
                           "World Health Organization", parse_iso(date), 1.25, 0.5))
     return items
 
