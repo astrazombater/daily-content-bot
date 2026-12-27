@@ -1,3 +1,19 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "date": "2026-12-27",
+      "key": "d41bd02973534ca9e3e9",
+      "title": "Middle East respiratory syndrome (MERS) - China",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+      "category": "viruses",
+      "platforms": {
+        "bluesky": "draft: missing BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
+        "instagram": "draft: missing IG_USER_ID, IG_ACCESS_TOKEN",
+        "pinterest": "draft: missing PINTEREST_BOARD_ID",
+        "reddit": "draft: missing REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USERNAME, REDDIT_PASSWORD",
+        "twitter": "draft: X API is pay-per-use; set variable X_ALLOW_PAID=true to opt in",
+        "quora": "draft: Quora has no public posting API"
+      }
+    }
+  ]
 }
