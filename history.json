@@ -14,6 +14,21 @@
         "twitter": "draft: X API is pay-per-use; set variable X_ALLOW_PAID=true to opt in",
         "quora": "draft: Quora has no public posting API"
       }
+    },
+    {
+      "date": "2026-12-28",
+      "key": "e6b366331e2cf3d56f48",
+      "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+      "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+      "category": "space",
+      "platforms": {
+        "bluesky": "draft: missing BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
+        "instagram": "draft: missing IG_USER_ID, IG_ACCESS_TOKEN",
+        "pinterest": "draft: missing PINTEREST_BOARD_ID",
+        "reddit": "draft: missing REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USERNAME, REDDIT_PASSWORD",
+        "twitter": "draft: X API is pay-per-use; set variable X_ALLOW_PAID=true to opt in",
+        "quora": "draft: Quora has no public posting API"
+      }
     }
   ]
 }
