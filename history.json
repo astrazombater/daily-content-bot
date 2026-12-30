@@ -44,6 +44,21 @@
         "twitter": "draft: X API is pay-per-use; set variable X_ALLOW_PAID=true to opt in",
         "quora": "draft: Quora has no public posting API"
       }
+    },
+    {
+      "date": "2026-12-30",
+      "key": "1d6665d9ede6d20808bd",
+      "title": "Kou Fumimura's Manga Lover Manga Ends",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/kou-fumimura-manga-lover-manga-ends/.245232",
+      "category": "anime",
+      "platforms": {
+        "bluesky": "draft: missing BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
+        "instagram": "draft: missing IG_USER_ID, IG_ACCESS_TOKEN",
+        "pinterest": "draft: missing PINTEREST_BOARD_ID",
+        "reddit": "draft: missing REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USERNAME, REDDIT_PASSWORD",
+        "twitter": "draft: X API is pay-per-use; set variable X_ALLOW_PAID=true to opt in",
+        "quora": "draft: Quora has no public posting API"
+      }
     }
   ]
 }
