@@ -59,6 +59,21 @@
         "twitter": "draft: X API is pay-per-use; set variable X_ALLOW_PAID=true to opt in",
         "quora": "draft: Quora has no public posting API"
       }
+    },
+    {
+      "date": "2026-12-31",
+      "key": "cc62545e94c97f57bc51",
+      "title": "M 6.0 - 144 km S of Boyolangu, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
+      "category": "survival",
+      "platforms": {
+        "bluesky": "draft: missing BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
+        "instagram": "draft: missing IG_USER_ID, IG_ACCESS_TOKEN",
+        "pinterest": "draft: missing PINTEREST_BOARD_ID",
+        "reddit": "draft: missing REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USERNAME, REDDIT_PASSWORD",
+        "twitter": "draft: X API is pay-per-use; set variable X_ALLOW_PAID=true to opt in",
+        "quora": "draft: Quora has no public posting API"
+      }
     }
   ]
 }
