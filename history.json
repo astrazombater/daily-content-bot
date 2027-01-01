@@ -74,6 +74,21 @@
         "twitter": "draft: X API is pay-per-use; set variable X_ALLOW_PAID=true to opt in",
         "quora": "draft: Quora has no public posting API"
       }
+    },
+    {
+      "date": "2027-01-01",
+      "key": "a9bb8718d103af4c3943",
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "category": "tech",
+      "platforms": {
+        "bluesky": "draft: missing BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
+        "instagram": "draft: missing IG_USER_ID, IG_ACCESS_TOKEN",
+        "pinterest": "draft: missing PINTEREST_BOARD_ID",
+        "reddit": "draft: missing REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USERNAME, REDDIT_PASSWORD",
+        "twitter": "draft: X API is pay-per-use; set variable X_ALLOW_PAID=true to opt in",
+        "quora": "draft: Quora has no public posting API"
+      }
     }
   ]
 }
