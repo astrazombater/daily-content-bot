@@ -89,6 +89,21 @@
         "twitter": "draft: X API is pay-per-use; set variable X_ALLOW_PAID=true to opt in",
         "quora": "draft: Quora has no public posting API"
       }
+    },
+    {
+      "date": "2027-01-02",
+      "key": "409ba5be0abf0161342e",
+      "title": "Differential effects of blue and red light on growth, metabolism, and transcriptomic regulation in Ophiocordyceps sinensis.",
+      "url": "https://europepmc.org/article/MED/43222437",
+      "category": "zombies",
+      "platforms": {
+        "bluesky": "draft: missing BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
+        "instagram": "draft: missing IG_USER_ID, IG_ACCESS_TOKEN",
+        "pinterest": "draft: missing PINTEREST_BOARD_ID",
+        "reddit": "draft: missing REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USERNAME, REDDIT_PASSWORD",
+        "twitter": "draft: X API is pay-per-use; set variable X_ALLOW_PAID=true to opt in",
+        "quora": "draft: Quora has no public posting API"
+      }
     }
   ]
 }
